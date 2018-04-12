@@ -28,6 +28,7 @@ fs.run()
 ``A class which holds options and requirements for FridaSec``
 
 **set_frida_message_callback**
+*param* callback
 
 **set_start_delay**
 
