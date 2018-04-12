@@ -4,6 +4,6 @@
 
 ### API Docs
 
-[https://github.com/iGio90/frida-sec/wiki/Python](Python)
+[Python](https://github.com/iGio90/frida-sec/wiki/Python)
 
 [https://github.com/iGio90/frida-sec/wiki/JavaScript](JavaScript)
