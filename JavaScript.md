@@ -12,7 +12,7 @@ frida-sec JavaScript API doc
 * ### ntohs
 * ### ntohl
 
-## **additional api**
+## **additional API**
 
 * ### backtrace()
 * ### getPr(address)
