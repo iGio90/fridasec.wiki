@@ -19,7 +19,8 @@ t.set_target_module('target.so')
 t.set_frida_message_callback(on_message)
 
 fs = FridaSec(t)
-fs.run()```
+fs.run()
+```
 
 ----------
 ##Classes
