@@ -15,7 +15,7 @@ frida-sec JavaScript API doc
 ## **additional API**
 
 * ### backtrace()
-* ### getPr(address)
+* ### getPtr(address)
 * ### mapFd(fd, read)
 
 ## **shortcuts**
