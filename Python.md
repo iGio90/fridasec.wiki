@@ -25,7 +25,7 @@ fs.run()
 ## Classes
 
 ### Target
-``A class which holds options and requirements for FridaSec``
+``Holds options and requirements for FridaSec``
 
 **set_frida_message_callback**
 
@@ -36,7 +36,7 @@ fs.run()
 **set_target_module**
 
 ### FridaSec
-``the class will retrive available usb device, take care of spawning/resuming the process and inject the script on top of fridasec js api``
+``Will retrive available usb device, take care of spawning/resuming the process and inject the script on top of fridasec js api``
 
 **enumerate_applications**
 
