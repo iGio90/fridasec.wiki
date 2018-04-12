@@ -6,4 +6,4 @@
 
 [Python](https://github.com/iGio90/frida-sec/wiki/Python)
 
-[https://github.com/iGio90/frida-sec/wiki/JavaScript](JavaScript)
+[JavaScript](https://github.com/iGio90/frida-sec/wiki/JavaScript)
