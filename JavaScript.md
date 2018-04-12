@@ -19,7 +19,7 @@ frida-sec JavaScript API doc
 * ### mapFd(fd, read)
 
 ## **shortcuts**
-``Usefull shortcut for common methods``
+``Usefull shortcuts for common methods``
 
 * ### bt
 ``backtrace``
