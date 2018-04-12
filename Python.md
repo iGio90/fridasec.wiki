@@ -25,5 +25,14 @@ fs.run()
 ## Classes
 
 ### Target
+``A class which holds options and requirements for FridaSec``
+
+**set_frida_message_callback**
+
+**set_start_delay**
+
+**set_script**
+
+**set_target_module**
 
 ### FridaSec
