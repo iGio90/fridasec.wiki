@@ -27,7 +27,9 @@ frida-sec JavaScript API doc
 ## **hook API**
 ``to expose additional api for a single hook, we are wrapping Interceptor.attach with an own implementation which is shipped as usual with *this* object. Inside the hook, additional api are available``
 
-**reg,registers** 
+* **reg,registers** 
+
+``object with registers and values``
 
 ## **shortcuts**
 ``Usefull shortcuts for common methods``
