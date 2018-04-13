@@ -1,6 +1,6 @@
 ### Setup
 
-```pip3 install git+https://github.com/iGio90/frida-sec```
+```pip3 install git+https://github.com/iGio90/fridasec```
 
 ### API Docs
 
