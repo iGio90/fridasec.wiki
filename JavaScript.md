@@ -24,6 +24,11 @@ frida-sec JavaScript API doc
 
 ``retrive port and address from a socket fd``
 
+## **hook API**
+``to expose additional api for a single hook, we are wrapping Interceptor.attach with an own implementation which is shipped as usual with *this* object. Inside the hook, additional api are available``
+
+**reg,registers** 
+
 ## **shortcuts**
 ``Usefull shortcuts for common methods``
 
@@ -31,7 +36,7 @@ frida-sec JavaScript API doc
 ``backtrace``
 * **hook**
 ``Interceptor.attach``
-* **memRead**
+* **mr,memRead**
 ``Memory.readByteArray``
-* **memWrite**
+* **mw,memWrite**
 ``Memory.writeByteArray``
