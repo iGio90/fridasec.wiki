@@ -19,6 +19,7 @@ frida-sec JavaScript API doc
 * **getPtr(offset)**
 
 ``if target module is defined, retrieve a NativePointer calculated from module base address``
+* **libcPtr(offset)**
 * **mapFd(fd, read)**
 
 ``retrive port and address from a socket fd``
