@@ -1,4 +1,4 @@
-### Python
+### Python (main.py)
 
 ```python
 from fridasec import FridaSec, Target
@@ -16,7 +16,7 @@ fs = FridaSec(t)
 fs.run()
 ```
 
-### JavaScript
+### JavaScript (script.js)
 
 ```javascript
 // Read and change r0 on malloc call
