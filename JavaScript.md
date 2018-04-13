@@ -15,6 +15,7 @@ frida-sec JavaScript API doc
 ## **additional API**
 
 * ### backtrace()
+* ### dump(address, length, file_name)
 * ### getPtr(offset)
 ``if target module is defined, retrieve a NativePointer calculated from module base address``
 * ### mapFd(fd, read)
