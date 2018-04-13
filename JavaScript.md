@@ -7,7 +7,7 @@ frida-sec JavaScript API doc
 ## **native functions**
 ``Native functions references``
 
-* ### getpeername
+* ***getpeername***
 * ### getsockname
 * ### ntohs
 * ### ntohl
