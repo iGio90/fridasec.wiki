@@ -2,33 +2,33 @@ frida-sec JavaScript API doc
 ============================
 
 ## **references**
-* ### target
+* **target**
 
 ## **native functions**
 ``Native functions references``
 
-* ***getpeername***
-* ### getsockname
-* ### ntohs
-* ### ntohl
+* **getpeername**
+* **getsockname**
+* **ntohs**
+* **ntohl**
 
 ## **additional API**
 
-* ### backtrace()
-* ### dump(address, length, file_name)
-* ### getPtr(offset)
+* **backtrace()**
+* **dump(address, length, file_name)**
+* **getPtr(offset)**
 ``if target module is defined, retrieve a NativePointer calculated from module base address``
-* ### mapFd(fd, read)
+* **mapFd(fd, read)**
 ``retrive port and address from a socket fd``
 
 ## **shortcuts**
 ``Usefull shortcuts for common methods``
 
-* ### bt
+* **bt**
 ``backtrace``
-* ### hook
+* **hook**
 ``Interceptor.attach``
-* ### memRead
+* **memRead**
 ``Memory.readByteArray``
-* ### memWrite
+* **memWrite**
 ``Memory.writeByteArray``
