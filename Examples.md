@@ -20,7 +20,9 @@ fs.run()
 
 ```javascript
 // Read and change r0 on malloc call
+// backtrace
 hook(libcPtr('malloc'), function() {
+    console.log(backtrace());
     console.log('malloc');
     console.log(regs.r0);
     regs.r0 = 0xDEAD;
